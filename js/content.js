@@ -13,7 +13,7 @@
    Think twice before publishing a transcript or a CV with a phone number to a public
    page: anyone on the internet can open it. */
 window.DOCUMENTS = {
-  cv: "assets/docs/Nadia_Izzati_CV.pdf",
+  cv: "https://drive.google.com/file/d/1Owjdur5-pSWNr8DdYUJOOEPzFzfmu8cB/view?usp=sharing",
   transcript: "assets/docs/Nadia_Izzati_Transcript.pdf"
 };
 
